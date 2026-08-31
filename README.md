@@ -128,15 +128,7 @@ saas-growth-analytics/
 | MRR | Monthly recurring revenue from active subscriptions |
 | Experiment lift | Activation rate difference between control and treatment |
 
-## Documentation
 
-Full project documentation is built with Sphinx:
-
-```bash
-make docs        # live-reload server on port 8000
-make docs-build  # one-shot HTML build to docs/_build/html
-
----
 
 ## 👨‍💻 Author
 **Shil Gawande**  
