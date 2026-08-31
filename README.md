@@ -135,8 +135,13 @@ Full project documentation is built with Sphinx:
 ```bash
 make docs        # live-reload server on port 8000
 make docs-build  # one-shot HTML build to docs/_build/html
-```
 
-## License
+---
 
-MIT
+## 👨‍💻 Author
+**Shil Gawande**  
+Data Analyst | Python · SQL · Power BI  
+📧 [gawandeshil9@gmail.com]  
+🌐 [https://www.linkedin.com/in/shilgawande2004]  
+
+---
